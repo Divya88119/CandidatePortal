@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "pCrtQym7JgLxWFitYqNFfRb4D+yDEuR+7pX9I9cWIns=",
+  "Source": "CandidateInfoApi",
+  "BasePath": "_content/CandidateInfoApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CandidateInfoApi\\wwwroot",
+      "Source": "CandidateInfoApi",
+      "ContentRoot": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\wwwroot\\",
+      "BasePath": "_content/CandidateInfoApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\wwwroot\\UploadedResumes\\236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf",
+      "SourceId": "CandidateInfoApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\wwwroot\\",
+      "BasePath": "_content/CandidateInfoApi",
+      "RelativePath": "UploadedResumes/236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\UploadedResumes\\236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf"
+    },
+    {
+      "Identity": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\wwwroot\\UploadedResumes\\598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf",
+      "SourceId": "CandidateInfoApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\wwwroot\\",
+      "BasePath": "_content/CandidateInfoApi",
+      "RelativePath": "UploadedResumes/598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\UploadedResumes\\598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf"
+    }
+  ]
+}

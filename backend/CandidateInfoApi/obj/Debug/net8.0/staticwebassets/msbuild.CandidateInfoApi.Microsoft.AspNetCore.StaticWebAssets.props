@@ -1,0 +1,36 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\UploadedResumes\236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>CandidateInfoApi</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/CandidateInfoApi</BasePath>
+      <RelativePath>UploadedResumes/236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\UploadedResumes\236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\UploadedResumes\598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf))">
+      <SourceType>Package</SourceType>
+      <SourceId>CandidateInfoApi</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/CandidateInfoApi</BasePath>
+      <RelativePath>UploadedResumes/598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath($(MSBuildThisFileDirectory)..\staticwebassets\UploadedResumes\598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf))</OriginalItemSpec>
+    </StaticWebAsset>
+  </ItemGroup>
+</Project>

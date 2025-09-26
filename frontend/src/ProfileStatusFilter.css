@@ -1,0 +1,276 @@
+.profile-table-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+.profile-table {
+  width: 100%;
+  max-width: 1200px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+
+.profile-table th, .profile-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 0.95rem;
+}
+
+.profile-table th {
+  background-color: #1976d2;
+  color: #ffffff;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #1565c0;
+}
+
+.profile-table tr:hover {
+  background-color: #f0f8ff;
+  transition: background 0.2s ease-in-out;
+}
+
+.profile-table input[type="text"],
+.profile-table select {
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background-color: #f9f9f9;
+  transition: border-color 0.2s;
+}
+
+.profile-table input[type="text"]:focus,
+.profile-table select:focus {
+  border-color: #1976d2;
+  outline: none;
+  background-color: #fff;
+}
+
+
+.status-badge {
+  display: inline-block;
+  padding: 0.35em 0.9em;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+  text-transform: capitalize;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.status-badge:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.profile-table .icon {
+  font-size: 1.2rem;
+  color: #1976d2;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.profile-table .icon:hover {
+  color: #0d47a1;
+}
+
+.profile-table thead th {
+  position: sticky;
+  top: 0;
+  background-color: #1976d2;
+  z-index: 2;
+}
+
+.profile-table tr {
+  transition: background-color 0.2s ease;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5); /* subtle dark overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.popup-content {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.4s ease-out;
+  position: relative;
+}
+
+.popup-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  color: #1976d2;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.popup-close:hover {
+  color: #0d47a1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+backdrop-filter: blur(4px);
+
+@media (max-width: 600px) {
+  .popup-content {
+    padding: 1.2rem;
+  }
+}
+
+/* Status-specific color variations */
+.status-no-response {
+  background-color: #9e9e9e;
+  color: #ffffff;
+}
+
+.status-disconnected {
+  background-color: #ff7043;
+  color: #ffffff;
+}
+
+.status-pending {
+  background-color: #ffb74d;
+  color: #333333;
+}
+
+.status-submitted {
+  background-color: #64b5f6;
+  color: #ffffff;
+}
+
+.status-interview {
+  background-color: #4db6ac;
+  color: #ffffff;
+}
+
+.status-shortlisted {
+  background-color: #81c784;
+  color: #ffffff;
+}
+
+.status-joined {
+  background-color: #4caf50;
+  color: #ffffff;
+}
+
+.status-not-joined {
+  background-color: #fbc02d;
+  color: #333333;
+}
+
+.status-rejected {
+  background-color: #e57373;
+  color: #ffffff;
+}
+
+.status-not-interested {
+  background-color: #bdbdbd;
+  color: #333333;
+}
+
+.status-default {
+  background-color: #eeeeee;
+  color: #333333;
+}
+
+.status-badge {
+  position: relative;
+  cursor: help;
+}
+.status-legend {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.status-legend ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.status-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.status-legend-container {
+  margin-bottom: 1.5rem;
+}
+
+.toggle-legend-btn {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 0.8rem;
+  transition: background 0.2s ease;
+}
+
+.toggle-legend-btn:hover {
+  background-color: #1565c0;
+}
+
+.status-legend ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.status-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}

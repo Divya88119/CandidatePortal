@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\wwwroot\\UploadedResumes\\236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf",
+      "PackagePath": "staticwebassets\\UploadedResumes\\236a1ff7-d0d1-4b4a-8358-8b07b6b9579f_SUBRAMANIAN_BDE_NFINITY.pdf"
+    },
+    {
+      "Id": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\wwwroot\\UploadedResumes\\598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf",
+      "PackagePath": "staticwebassets\\UploadedResumes\\598b3fd7-a413-4bae-a830-0813530385b6_DHESAKODIKUMARAN_BDE_NFINITY.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.CandidateInfoApi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.CandidateInfoApi.props",
+      "PackagePath": "build\\CandidateInfoApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.CandidateInfoApi.props",
+      "PackagePath": "buildMultiTargeting\\CandidateInfoApi.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.CandidateInfoApi.props",
+      "PackagePath": "buildTransitive\\CandidateInfoApi.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

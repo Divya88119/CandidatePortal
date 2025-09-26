@@ -1,0 +1,10 @@
+.profile-form .success {
+  color: #43a047;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+.profile-form .error {
+  color: #d32f2f;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}

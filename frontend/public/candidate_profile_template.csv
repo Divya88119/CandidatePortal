@@ -1,0 +1,3 @@
+CandidateName,JobTitle,CompanyName,Qualification,Location,Passout,ExperienceType,ContactNumber,Email,Date,InterviewDate,ApplicationStatus,Status,SelectedJobPortal,Notes
+John Doe,Software Engineer,Acme Corp,B.Tech,New York,2018,Full-Time,1234567890,john.doe@email.com,7/23/2025,7/30/2025,Interested,Active,LinkedIn,Good candidate
+Jane Smith,Data Analyst,Data Inc,M.Sc,San Francisco,2019,Internship,9876543210,jane.smith@email.com,7/22/2025,7/29/2025,Pending,Active,Naukri,Needs follow-up

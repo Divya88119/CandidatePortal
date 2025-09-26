@@ -1,0 +1,9 @@
+# .NET build
+bin/
+obj/
+
+# Node
+node_modules/
+
+# Secrets/config
+.env
