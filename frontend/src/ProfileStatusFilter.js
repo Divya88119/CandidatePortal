@@ -100,7 +100,7 @@ const getStatusMeta = (status) => {
     case 'shortlisted': return { class: 'status-shortlisted', icon: '⭐' };
     case 'offer accepted - joined': return { class: 'status-joined', icon: '✅' };
     case 'offer accepted - not joined': return { class: 'status-not-joined', icon: '❌' };
-    case 'rejected': return { class: 'status-rejected', icon: '🚫' };
+    case 'rejected by hr': return { class: 'status-rejected', icon: '🚫' };
     case 'not interested': return { class: 'status-not-interested', icon: '🙅‍♀️' };
     default: return { class: 'status-default', icon: '❔' };
   }
@@ -116,7 +116,7 @@ const statusLegendItems = [
   { label: 'Shortlisted', class: 'status-shortlisted', icon: '⭐' },
   { label: 'Offer Accepted - Joined', class: 'status-joined', icon: '✅' },
   { label: 'Offer Accepted - Not Joined', class: 'status-not-joined', icon: '❌' },
-  { label: 'Rejected', class: 'status-rejected', icon: '🚫' },
+  { label: 'Rejected by HR', class: 'status-rejected', icon: '🚫' },
   { label: 'Not Interested', class: 'status-not-interested', icon: '🙅‍♀️' },
   { label: 'Unknown', class: 'status-default', icon: '❔' }
 ];

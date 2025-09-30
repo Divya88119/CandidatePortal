@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\CandidateInfoApi.csproj": {}
+    "D:\\VSCodeProjects\\CandidateInfo\\backend\\candidateInfoApi\\CandidateInfoApi.csproj": {}
   },
   "projects": {
-    "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\CandidateInfoApi.csproj": {
+    "D:\\VSCodeProjects\\CandidateInfo\\backend\\candidateInfoApi\\CandidateInfoApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\CandidateInfoApi.csproj",
+        "projectUniqueName": "D:\\VSCodeProjects\\CandidateInfo\\backend\\candidateInfoApi\\CandidateInfoApi.csproj",
         "projectName": "CandidateInfoApi",
-        "projectPath": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\CandidateInfoApi.csproj",
+        "projectPath": "D:\\VSCodeProjects\\CandidateInfo\\backend\\candidateInfoApi\\CandidateInfoApi.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "D:\\VSCodeProjects\\CandidateInfo\\backend\\CandidateInfoApi\\obj\\",
+        "outputPath": "D:\\VSCodeProjects\\CandidateInfo\\backend\\candidateInfoApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"

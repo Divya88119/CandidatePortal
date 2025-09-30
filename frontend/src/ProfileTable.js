@@ -218,7 +218,7 @@ const ProfileTable = (email) => {
     'Shortlisted',
     'Offer Accepted - Joined',
     'Offer Accepted - Not Joined',
-    'Rejected', 'Not Interested'
+    'Rejected by HR', 'Not Interested'
   ];
 
 

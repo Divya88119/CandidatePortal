@@ -30,7 +30,7 @@ const initialStatusOptions = [
   'Shortlisted',
   'Offer Accepted - Joined',
   'Offer Accepted - Not Joined',
-  'Rejected',
+  'Rejected by HR',
   'Not Interested'
 ];
 
@@ -38,11 +38,11 @@ const initialStatusOptions = [
 const EXCLUDED_STATUSES = [
   'No Response',
   'Disconnected the Call',
-  'Rejected',
+  'Rejected by HR',
   'Not Interested'
 ];
 
-export default function Dashboard({ userEmail }) {
+export default function Dashboard({ email: userEmail, isAdmin }) {
   const [profiles, setProfiles] = useState([]);
   const [loading, setLoading]   = useState(true);
 
@@ -52,11 +52,82 @@ export default function Dashboard({ userEmail }) {
   const [startDate, setStartDate]       = useState('');
   const [endDate, setEndDate]           = useState('');
 const [message, setMessage] = useState(null);
-  let userEmailTemp = '';
+console.log('Dashboard userEmail prop:', userEmail);
+
+// 1) Derive a single, safe email value once
+  const [currentEmail] = useState(() => {
+    // either use the prop or fall back to localStorage
+    const raw = userEmail || localStorage.getItem('userEmail') || '';
     try {
-      const userEmailRaw = localStorage.getItem('userEmail') || userEmail;
+      // if it’s a JSON-stringified value, parse it…
+      return JSON.parse(raw);
+    } catch {
+      // …otherwise just return the raw string
+      return raw;
+    }
+  });
+
+// 2) Main effect: validate email then fetch profiles
+  useEffect(() => {
+    // if there’s no email, bail out
+    if (!currentEmail) {
+      setMessage({ type: 'error', text: 'Missing user email. Please log in.' });
+      setLoading(false);
+      return;
+    }
+
+    // fetch by email
+    async function fetchProfiles() {
+      try {
+        const res = await fetch(
+          `http://localhost:5080/api/ResumeDetails/by-email?email=${encodeURIComponent(
+            currentEmail
+          )}`
+        );
+        const data = await res.json();
+
+        // normalize whatever shape the API returns
+        const rawList = Array.isArray(data.records?.$values)
+          ? data.records.$values
+          : Array.isArray(data.records)
+          ? data.records
+          : [];
+
+        const normalized = rawList.map((profile) => ({
+          ...profile,
+          experienceDetail: profile.experienceDetail || {},
+          statusUpdates: Array.isArray(profile.statusUpdates?.$values)
+            ? profile.statusUpdates.$values
+            : profile.statusUpdates || [],
+        }));
+
+        setProfiles(normalized);
+      } catch (err) {
+        console.error('Fetch error:', err);
+        setMessage({ type: 'error', text: 'Failed to load profiles.' });
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    fetchProfiles();
+  }, [currentEmail]);
+
+
+console.log('Current email used for fetch:', currentEmail);
+
+
+
+  /*let userEmailTemp = '';
+    try {
+      const userEmailRaw = userEmail || localStorage.getItem('userEmail');
+      console.log('Raw userEmail from localStorage-userEmailRaw:', userEmailRaw);
       const parsed = JSON.parse(userEmailRaw);
-      userEmailTemp = typeof parsed === 'string' ? parsed : parsed?.candidateEmail || '';
+      
+      //userEmailTemp = typeof parsed === 'string' ? parsed : parsed?.candidateEmail || '';
+      userEmailTemp = typeof parsed === 'string' ? parsed : parsed?.userEmailRaw || '';
+      userEmailTemp=userEmailRaw;
+      console.log('User email:', userEmailTemp);
     } catch (err) {
       console.warn('Failed to parse userEmail from localStorage:', err);
     }
@@ -68,9 +139,10 @@ const [message, setMessage] = useState(null);
         return;
       }
     }, [userEmailTemp]);
+    console.log('User email after effect:', userEmailTemp);*/
 
   // 1) Fetch & normalize on mount
-  useEffect(() => {
+ /* useEffect(() => {
     const fetchProfiles = async () => {
       try {
         const res  = await fetch(
@@ -100,7 +172,7 @@ const [message, setMessage] = useState(null);
     };
 
     fetchProfiles();
-  }, [userEmail]);
+  }, [userEmail]);*/
 
   // 2) Build & filter the flat follow-up list by interviewDate
   // inside Dashboard component

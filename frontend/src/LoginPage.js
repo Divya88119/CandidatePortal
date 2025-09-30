@@ -44,6 +44,7 @@ function LoginPage({ onLogin }) {
         setError('Please enter both email and password.');
       }
     };
+    console.log("From Db Email:", email, "Password:", password, "Error:", error);
 
     return (
       <div className="login-container">

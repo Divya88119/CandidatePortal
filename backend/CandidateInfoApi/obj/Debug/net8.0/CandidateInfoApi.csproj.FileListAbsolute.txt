@@ -197,3 +197,4 @@ D:\VSCodeProjects\CandidateInfo\backend\CandidateInfoApi\bin\Debug\net8.0\runtim
 D:\VSCodeProjects\CandidateInfo\backend\CandidateInfoApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 D:\VSCodeProjects\CandidateInfo\backend\CandidateInfoApi\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 D:\VSCodeProjects\CandidateInfo\backend\CandidateInfoApi\bin\Debug\net8.0\CandidateInfoApi.staticwebassets.runtime.json
+D:\VSCodeProjects\CandidateInfo\backend\candidateInfoApi\obj\Debug\net8.0\CandidateInfoApi.sourcelink.json
